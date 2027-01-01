@@ -1,9 +1,23 @@
-#!/bin/bash
+#!/bin/sh
 set -e
 
 # 小旺数码 · 延迟升级 — Codemagic (macOS) 未签名 IPA 构建脚本
-WORK="$(cd "$(dirname "$0")" && pwd)"
+WORK="$(pwd)"
 cd "$WORK"
+
+if [ -z "${DEVELOPER_DIR:-}" ] || [ ! -x "$DEVELOPER_DIR/usr/bin/xcodebuild" ]; then
+  for X in /Applications/Xcode*.app/Contents/Developer; do
+    if [ -x "$X/usr/bin/xcodebuild" ]; then
+      DEVELOPER_DIR="$X"
+      export DEVELOPER_DIR
+      break
+    fi
+  done
+fi
+if [ -n "${DEVELOPER_DIR:-}" ]; then
+  PATH="$DEVELOPER_DIR/usr/bin:$DEVELOPER_DIR/Toolchains/XcodeDefault.xctoolchain/usr/bin:$PATH"
+  export PATH
+fi
 
 echo "=== Xcode ==="
 xcodebuild -version
@@ -12,7 +26,6 @@ if ! command -v ldid >/dev/null 2>&1; then
   echo "=== Installing ldid ==="
   brew install ldid
 fi
-ldid -v 2>&1 | head -2 || true
 
 echo "=== Build unsigned app ==="
 xcodebuild \
@@ -31,7 +44,6 @@ APP="$WORK/build/Release-iphoneos/Regitela.app"
 test -d "$APP"
 
 echo "=== Bundle built-in resources ==="
-mkdir -p "$APP"
 cp -a Regitela/Resources/. "$APP/"
 ls -l "$APP"/XWDelay_*.mobileconfig
 
@@ -53,7 +65,7 @@ ldid -SRegitela/Regitela.entitlements "$APP/rgtroot"
 ldid -e "$APP/Regitela"
 mkdir -p "$WORK/Payload"
 cp -a "$APP" "$WORK/Payload/"
-(cd "$WORK" && zip -qry9 "$OUT/XWOTADelay_${VERSION}.ipa" Payload)
+zip -qry9 "$OUT/XWOTADelay_${VERSION}.ipa" Payload
 rm -rf "$WORK/Payload"
 
 echo "=== Package TIPA (TrollStore entitlements) ==="
@@ -62,7 +74,7 @@ ldid -SRegitela/TrollStore.entitlements "$APP/rgtroot"
 ldid -e "$APP/Regitela"
 mkdir -p "$WORK/Payload"
 cp -a "$APP" "$WORK/Payload/"
-(cd "$WORK" && zip -qry9 "$OUT/XWOTADelay_${VERSION}.tipa" Payload)
+zip -qry9 "$OUT/XWOTADelay_${VERSION}.tipa" Payload
 rm -rf "$WORK/Payload"
 
 echo "=== Done ==="
