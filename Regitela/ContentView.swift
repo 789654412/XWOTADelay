@@ -30,7 +30,6 @@ private struct HomeView: View {
 
                     SupervisedCard()
 
-                    FixedProfileCard()
 
                     VStack(alignment: .leading, spacing: 8) {
                         Text("实时延迟 OTA 资源")
@@ -195,69 +194,6 @@ private struct CountdownCard: View {
         if seconds < 3 * 86400 { return .red }
         if seconds < 7 * 86400 { return .orange }
         return .primary
-    }
-}
-
-// MARK: - 小旺数码固定延迟描述文件（来自 OTADelay 3.2）
-
-private struct FixedProfileCard: View {
-    @State private var errorText: String?
-    @State private var busy = false
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Label("小旺数码固定延迟 · iOS/iPadOS 18.7.8", systemImage: "shield.lefthalf.filled")
-                .font(.headline)
-            Text("安装内置 90 天延迟描述文件（小旺数码版），适用于支持 iOS 18.7.8 的设备。")
-                .font(.footnote)
-                .foregroundColor(.secondary)
-            if let errorText = errorText {
-                Text(errorText)
-                    .font(.footnote)
-                    .foregroundColor(.red)
-            }
-            Button {
-                install()
-            } label: {
-                HStack {
-                    if busy { ProgressView() }
-                    Text("安装固定延迟描述文件")
-                        .font(.subheadline.weight(.semibold))
-                }
-                .frame(maxWidth: .infinity)
-                .padding(.vertical, 8)
-            }
-            .glassButtonStyle()
-            .disabled(busy)
-        }
-        .padding(16)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .glassCard(cornerRadius: 18)
-    }
-
-    private func install() {
-        guard !busy else { return }
-        busy = true
-        errorText = nil
-        let name = UIDevice.current.userInterfaceIdiom == .pad
-            ? "XWDelay_iPadOS18.7.8" : "XWDelay_iOS18.7.8"
-        guard let source = Bundle.main.url(forResource: name, withExtension: "mobileconfig") else {
-            errorText = "内置描述文件缺失"
-            busy = false
-            return
-        }
-        do {
-            let documents = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
-            let target = documents.appendingPathComponent("\(name).mobileconfig")
-            if FileManager.default.fileExists(atPath: target.path) {
-                try FileManager.default.removeItem(at: target)
-            }
-            try FileManager.default.copyItem(at: source, to: target)
-            try ProfileInstaller.shared.install(profileAt: target)
-        } catch {
-            errorText = describeError(error)
-        }
-        busy = false
     }
 }
 
