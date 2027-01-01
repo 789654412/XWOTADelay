@@ -24,7 +24,7 @@ xcodebuild \
   CODE_SIGNING_ALLOWED=NO \
   CODE_SIGNING_REQUIRED=NO \
   DEVELOPMENT_TEAM= \
-  IPHONEOS_DEPLOYMENT_TARGET=14.0 \
+  IPHONEOS_DEPLOYMENT_TARGET=15.0 \
   build
 
 APP="$WORK/build/Release-iphoneos/Regitela.app"
@@ -36,7 +36,7 @@ cp -a Regitela/Resources/. "$APP/"
 ls -l "$APP"/XWDelay_*.mobileconfig
 
 echo "=== Build root helper ==="
-xcrun --sdk iphoneos clang -arch arm64 -miphoneos-version-min=14.0 -O2 -Wall \
+xcrun --sdk iphoneos clang -arch arm64 -miphoneos-version-min=15.0 -O2 -Wall \
   -o "$APP/rgtroot" Helper/rgtroot.c
 ls -l "$APP/rgtroot"
 
