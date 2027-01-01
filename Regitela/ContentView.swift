@@ -67,10 +67,10 @@ private struct HomeView: View {
                     }
 
                     VStack(alignment: .leading, spacing: 6) {
-                        Text("设备码：\(CBNLicense.shared.currentDeviceCode())")
+                        Text("设备码：\(CBNLicense.shared().currentDeviceCode())")
                             .font(.caption.monospacedDigit())
                             .foregroundColor(.secondary)
-                        Text("授权状态：\(CBNLicense.shared.activationSummaryText() ?? "未激活")")
+                        Text("授权状态：\(CBNLicense.shared().activationSummaryText() ?? "未激活")")
                             .font(.caption)
                             .foregroundColor(.secondary)
                         Button("注销激活") { showDeactivate = true }
@@ -111,7 +111,7 @@ private struct HomeView: View {
                 title: Text("注销激活"),
                 message: Text("注销后需要重新输入激活码，确定继续？"),
                 primaryButton: .destructive(Text("确定")) {
-                    CBNLicense.shared.deactivate()
+                    CBNLicense.shared().deactivate()
                     exit(0)
                 },
                 secondaryButton: .cancel(Text("取消"))

@@ -3,7 +3,7 @@ import UIKit
 
 /// 离线一机一码激活门禁：未激活时不展示任何功能界面。
 struct LicenseGate<Content: View>: View {
-    @State private var activated = CBNLicense.shared.checkActivated()
+    @State private var activated = CBNLicense.shared().checkActivated()
     private let content: () -> Content
 
     init(@ViewBuilder content: @escaping () -> Content) {
@@ -28,7 +28,7 @@ private struct LicenseActivateView: View {
     @State private var errorText: String?
     @State private var copied = false
 
-    private let license = CBNLicense.shared
+    private let license = CBNLicense.shared()
 
     var body: some View {
         ScrollView {

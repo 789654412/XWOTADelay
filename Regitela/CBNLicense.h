@@ -15,7 +15,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface CBNLicense : NSObject
 
-@property (class, nonatomic, readonly, strong) CBNLicense *shared;
++ (instancetype)shared;
 
 - (NSString *)deviceCode;
 - (NSString *)currentDeviceCode;
