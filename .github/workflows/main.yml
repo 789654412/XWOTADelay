@@ -46,7 +46,7 @@ jobs:
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             DEVELOPMENT_TEAM= \
-            IPHONEOS_DEPLOYMENT_TARGET=14.0 \
+            IPHONEOS_DEPLOYMENT_TARGET=15.0 \
             build
 
       - name: Build root helper and bundle resources
@@ -54,7 +54,7 @@ jobs:
           APP="build/Release-iphoneos/Regitela.app"
           test -d "$APP"
           cp -a Regitela/Resources/. "$APP/"
-          xcrun --sdk iphoneos clang -arch arm64 -miphoneos-version-min=14.0 -O2 -Wall \
+          xcrun --sdk iphoneos clang -arch arm64 -miphoneos-version-min=15.0 -O2 -Wall \
             -o "$APP/rgtroot" Helper/rgtroot.c
           ls -l "$APP/rgtroot" "$APP"/XWDelay_*.mobileconfig
 
