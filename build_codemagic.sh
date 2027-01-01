@@ -1,8 +1,8 @@
 #!/bin/bash
-set -euo pipefail
+set -e
 
 # 小旺数码 · 延迟升级 — Codemagic (macOS) 未签名 IPA 构建脚本
-WORK="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+WORK="$(cd "$(dirname "$0")" && pwd)"
 cd "$WORK"
 
 echo "=== Xcode ==="
