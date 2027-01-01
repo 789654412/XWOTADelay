@@ -1,0 +1,15 @@
+workflows:
+  build-unsigned-ipa:
+    name: Build XWOTADelay Unsigned IPA
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+    scripts:
+      - name: Install ldid
+        script: brew install ldid
+      - name: Build unsigned IPA and TIPA
+        script: bash ./build_codemagic.sh
+    artifacts:
+      - output/*.ipa
+      - output/*.tipa

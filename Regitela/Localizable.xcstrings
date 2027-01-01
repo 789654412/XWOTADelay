@@ -1,0 +1,1782 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "About": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关于"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        }
+      }
+    },
+    "Don't use this if the device is already managed by MDM. A setup screen may appear after the next respring or reboot. Quit the Settings app to apply.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果设备已由 MDM 管理，请勿使用。下次注销或重启后可能会出现设置界面。退出“设置”应用后生效。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't use this if the device is already managed by MDM. A setup screen may appear after the next respring or reboot. Quit the Settings app to apply."
+          }
+        }
+      }
+    },
+    "Failed to read: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "读取失败：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to read: %@"
+          }
+        }
+      }
+    },
+    "Failed to write: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写入失败：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to write: %@"
+          }
+        }
+      }
+    },
+    "Home": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主页"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home"
+          }
+        }
+      }
+    },
+    "How to Use": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用方法"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to Use"
+          }
+        }
+      }
+    },
+    "OFF": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OFF"
+          }
+        }
+      }
+    },
+    "ON": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ON"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刷新"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        }
+      }
+    },
+    "Set to OFF. Quit the Settings app to apply.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关闭。退出“设置”应用后生效。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set to OFF. Quit the Settings app to apply."
+          }
+        }
+      }
+    },
+    "Set to ON. Quit the Settings app to apply.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已开启。退出“设置”应用后生效。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set to ON. Quit the Settings app to apply."
+          }
+        }
+      }
+    },
+    "Supervised Mode": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "监管模式"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supervised Mode"
+          }
+        }
+      }
+    },
+    "Unknown": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown"
+          }
+        }
+      }
+    },
+    "Old Versions": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "旧版本"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Old Versions"
+          }
+        }
+      }
+    },
+    "Export Log": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出日志"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Log"
+          }
+        }
+      }
+    },
+    "Delayed OTA Deadline": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "延迟 OTA 截止倒计时"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delayed OTA Deadline"
+          }
+        }
+      }
+    },
+    "Loading delayed OTA resources…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在加载延迟 OTA 资源…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading delayed OTA resources…"
+          }
+        }
+      }
+    },
+    "Loading…": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加载中…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "No deadline data yet. Pull to refresh.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无截止数据，下拉刷新。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No deadline data yet. Pull to refresh."
+          }
+        }
+      }
+    },
+    "Retry": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重试"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retry"
+          }
+        }
+      }
+    },
+    "Delayed OTA profiles are not supported on iOS 27 and above. If you are on iOS 27 or above, you will not be able to use these.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "延迟 OTA 描述文件不支持 iOS 27 及以上系统。如果设备已在 iOS 27 或更高版本，将无法使用这些资源。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delayed OTA profiles are not supported on iOS 27 and above. If you are on iOS 27 or above, you will not be able to use these."
+          }
+        }
+      }
+    },
+    "Last updated: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最后更新：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last updated: %@"
+          }
+        }
+      }
+    },
+    "Source: dhinakg.github.io/delayed-otas.html": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来源：dhinakg.github.io/delayed-otas.html"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source: dhinakg.github.io/delayed-otas.html"
+          }
+        }
+      }
+    },
+    "Apple may pull a version at any time. Expiration dates are estimates.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "苹果可能随时撤下某个版本，到期日期仅为估算。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple may pull a version at any time. Expiration dates are estimates."
+          }
+        }
+      }
+    },
+    "Expired": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已到期"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expired"
+          }
+        }
+      }
+    },
+    "Latest available": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最新可用版本"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latest available"
+          }
+        }
+      }
+    },
+    "Alternate · iOS/iPadOS 14.5+ required": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternate · 需要 iOS/iPadOS 14.5+"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternate · iOS/iPadOS 14.5+ required"
+          }
+        }
+      }
+    },
+    "Not available with MDM": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MDM 设备不可用"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not available with MDM"
+          }
+        }
+      }
+    },
+    "Download Profile": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下载描述文件"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download Profile"
+          }
+        }
+      }
+    },
+    "No old version resources yet. Pull to refresh.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无旧版本资源，下拉刷新。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No old version resources yet. Pull to refresh."
+          }
+        }
+      }
+    },
+    "Supervised Mode switch and delayed OTA resources. All other upstream features were removed in this build.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "监管模式开关与延迟 OTA 资源。此版本已删除上游的其他全部功能。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supervised Mode switch and delayed OTA resources. All other upstream features were removed in this build."
+          }
+        }
+      }
+    },
+    "Turn on Supervised Mode on the Home tab, quit the Settings app to apply, then download a delayed OTA profile for your target version and install it from Settings. Delayed OTA profiles do not work on iOS 27 and above.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在主页打开监管模式，退出设置 App 使其生效，然后下载目标版本的延迟 OTA 描述文件并在设置中安装。延迟 OTA 描述文件不支持 iOS 27 及以上系统。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on Supervised Mode on the Home tab, quit the Settings app to apply, then download a delayed OTA profile for your target version and install it from Settings. Delayed OTA profiles do not work on iOS 27 and above."
+          }
+        }
+      }
+    },
+    "Don't enable Supervised Mode on a device that is already managed by MDM. Back up your device first.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不要在已被 MDM 管理的设备上开启监管模式。操作前请先备份设备。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't enable Supervised Mode on a device that is already managed by MDM. Back up your device first."
+          }
+        }
+      }
+    },
+    "Credits": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "致谢"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Credits"
+          }
+        }
+      }
+    },
+    "Licensed under GPL-3.0, the same license as upstream Regitela.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "采用 GPL-3.0 许可，与上游 Regitela 相同。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licensed under GPL-3.0, the same license as upstream Regitela."
+          }
+        }
+      }
+    },
+    "iOS (devices supporting iOS 27)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS（支持 iOS 27 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS (devices supporting iOS 27)"
+          }
+        }
+      }
+    },
+    "iPadOS (devices supporting iPadOS 27)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS（支持 iPadOS 27 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS (devices supporting iPadOS 27)"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Expires %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "到期：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expires %@"
+          }
+        }
+      }
+    },
+    "Delayed OTA": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OTA 延迟更新"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delayed OTA"
+          }
+        }
+      }
+    },
+    "d": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "天"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "d"
+          }
+        }
+      }
+    },
+    "Install Profile": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装描述文件"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install Profile"
+          }
+        }
+      }
+    },
+    "Share Profile": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享描述文件"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share Profile"
+          }
+        }
+      }
+    },
+    "iOS Legacy v4 (devices supporting up to iOS 18)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 旧版 v4（最高支持 iOS 18 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS Legacy v4 (devices supporting up to iOS 18)"
+          }
+        }
+      }
+    },
+    "iOS Legacy v3 (devices supporting up to iOS 16)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 旧版 v3（最高支持 iOS 16 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS Legacy v3 (devices supporting up to iOS 16)"
+          }
+        }
+      }
+    },
+    "iOS Legacy v2 (device supporting up to iOS 15)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 旧版 v2（最高支持 iOS 15 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS Legacy v2 (device supporting up to iOS 15)"
+          }
+        }
+      }
+    },
+    "iOS Legacy (device supporting up to iOS 12)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 旧版（最高支持 iOS 12 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS Legacy (device supporting up to iOS 12)"
+          }
+        }
+      }
+    },
+    "iPadOS Legacy v6 (devices supporting up to iPadOS 26)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS 旧版 v6（最高支持 iPadOS 26 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS Legacy v6 (devices supporting up to iPadOS 26)"
+          }
+        }
+      }
+    },
+    "iPadOS Legacy v5 (devices supporting up to iPadOS 18)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS 旧版 v5（最高支持 iPadOS 18 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS Legacy v5 (devices supporting up to iPadOS 18)"
+          }
+        }
+      }
+    },
+    "iPadOS Legacy v4 (devices supporting up to iPadOS 17)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS 旧版 v4（最高支持 iPadOS 17 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS Legacy v4 (devices supporting up to iPadOS 17)"
+          }
+        }
+      }
+    },
+    "iPadOS Legacy v3 (devices supporting up to iPadOS 16)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS 旧版 v3（最高支持 iPadOS 16 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS Legacy v3 (devices supporting up to iPadOS 16)"
+          }
+        }
+      }
+    },
+    "iPadOS Legacy v2 (devices supporting up to iPadOS 15)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS 旧版 v2（最高支持 iPadOS 15 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS Legacy v2 (devices supporting up to iPadOS 15)"
+          }
+        }
+      }
+    },
+    "iPadOS Legacy (devices supporting up to iOS 12)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS 旧版（最高支持 iOS 12 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPadOS Legacy (devices supporting up to iOS 12)"
+          }
+        }
+      }
+    },
+    "tvOS (devices supporting tvOS 27)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tvOS（支持 tvOS 27 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tvOS (devices supporting tvOS 27)"
+          }
+        }
+      }
+    },
+    "tvOS Legacy (devices supporting up to tvOS 26)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tvOS 旧版（最高支持 tvOS 26 的设备）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "tvOS Legacy (devices supporting up to tvOS 26)"
+          }
+        }
+      }
+    },
+    "macOS": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS"
+          }
+        }
+      }
+    },
+    "Telegram TrollStore Channel": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telegram 巨魔商店频道"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telegram TrollStore Channel"
+          }
+        }
+      }
+    },
+    "Read-back mismatch: expected %@, got %@.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回读不一致：期望 %@，实际 %@。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read-back mismatch: expected %@, got %@."
+          }
+        }
+      }
+    },
+    "Locks the update asset folder so iOS can't download updates. Turn it off to cancel a previous block. TrollStore / jailbreak install only.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锁定更新资源文件夹，系统无法下载更新。关闭可取消之前的屏蔽。仅巨魔/越狱安装可用。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Locks the update asset folder so iOS can't download updates. Turn it off to cancel a previous block. TrollStore / jailbreak install only."
+          }
+        }
+      }
+    },
+    "Updates blocked.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已屏蔽更新。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updates blocked."
+          }
+        }
+      }
+    },
+    "Update block removed.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已取消屏蔽更新。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update block removed."
+          }
+        }
+      }
+    },
+    "Failed: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "失败：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed: %@"
+          }
+        }
+      }
+    },
+    "TrollStore Permanent Update Block (Zhao Nan Method)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "巨魔永久屏蔽更新（赵楠方法）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TrollStore Permanent Update Block (Zhao Nan Method)"
+          }
+        }
+      }
+    },
+    "Delayed OTA Steps": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "延迟 OTA 操作流程"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delayed OTA Steps"
+          }
+        }
+      }
+    },
+    "If you ever used the Zhao Nan permanent update block, cancel it first with the switch in this app.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果曾经使用过赵楠永久屏蔽更新方法，先用本应用内的开关取消屏蔽。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you ever used the Zhao Nan permanent update block, cancel it first with the switch in this app."
+          }
+        }
+      }
+    },
+    "Turn on Supervised Mode below, restart the device, then check the top of Settings shows it is supervised.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启下方设备监督模式后重启设备，重启后查看设置顶部是否显示监管。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on Supervised Mode below, restart the device, then check the top of Settings shows it is supervised."
+          }
+        }
+      }
+    },
+    "Install the matching Delayed OTA profile below, then check for updates in Settings.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装下方对应的延迟 OTA 描述文件，然后到设置里检查更新。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install the matching Delayed OTA profile below, then check for updates in Settings."
+          }
+        }
+      }
+    },
+    "Delete the \"tvo26 update-block profile\" in Settings > General > VPN & Device Management.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请删除「设置-通用-VPN与设备管理」里的 tvo26 屏蔽更新描述文件。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete the \"tvo26 update-block profile\" in Settings > General > VPN & Device Management."
+          }
+        }
+      }
+    },
+    "If the target version doesn't appear, remove the profile, restart the device, and install the profile again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果检测不到对应的版本更新，请卸载描述文件后重启，重新安装描述文件。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the target version doesn't appear, remove the profile, restart the device, and install the profile again."
+          }
+        }
+      }
+    },
+    "Got It": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已了解"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Got It"
+          }
+        }
+      }
+    },
+    "Don't Show Again": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不再提醒"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't Show Again"
+          }
+        }
+      }
+    },
+    "TrollStore 3.0 hasn't announced supported versions yet, update with caution! It is confirmed not to support iOS 27.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "巨魔 3.0 尚未官宣支持版本，请谨慎更新！目前已官宣巨魔 3.0 不支持 iOS 27。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TrollStore 3.0 hasn't announced supported versions yet, update with caution! It is confirmed not to support iOS 27."
+          }
+        }
+      }
+    },
+    "No confirmed jailbreak support for iOS 27 yet either. Stay on the lowest iOS 27 version possible and don't update to the latest.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 27 越狱也尚未有确定支持的版本，请保持 iOS 27 尽量低的版本，请勿更新到最新版本。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No confirmed jailbreak support for iOS 27 yet either. Stay on the lowest iOS 27 version possible and don't update to the latest."
+          }
+        }
+      }
+    },
+    "Make TrollStore Great Again!": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "让巨魔再次伟大！"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make TrollStore Great Again!"
+          }
+        }
+      }
+    },
+    "Download on %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在 %@ 上下载"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download on %@"
+          }
+        }
+      }
+    },
+    "Not supported on iOS 27 and above": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS 27 及以上不支持"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not supported on iOS 27 and above"
+          }
+        }
+      }
+    },
+    "Alternate requires iOS/iPadOS 14.5+": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternate 需要 iOS/iPadOS 14.5+"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternate requires iOS/iPadOS 14.5+"
+          }
+        }
+      }
+    },
+    "Not higher than current version": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不高于当前版本"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not higher than current version"
+          }
+        }
+      }
+    },
+    "No delay data (offline snapshot)": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无延迟数据（离线快照）"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No delay data (offline snapshot)"
+          }
+        }
+      }
+    },
+    "No valid delay for this version. Refresh and try again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此版本无有效延迟天数，请刷新后重试。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No valid delay for this version. Refresh and try again."
+          }
+        }
+      }
+    },
+    "Offline snapshot data. Dates may be outdated; rows without delay data can't be downloaded.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "离线快照数据，日期可能已过期；无延迟数据的版本不能下载。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline snapshot data. Dates may be outdated; rows without delay data can't be downloaded."
+          }
+        }
+      }
+    },
+    "Turn off automatic updates, delete any beta profile and turn Beta Updates off.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭自动更新，删除 Beta 描述文件并关闭 Beta 更新。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn off automatic updates, delete any beta profile and turn Beta Updates off."
+          }
+        }
+      }
+    },
+    "Install the matching Delayed OTA profile below on the day you want to update, then check for updates in Settings.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在准备升级当天安装下方对应的延迟 OTA 描述文件，然后到设置里检查更新。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install the matching Delayed OTA profile below on the day you want to update, then check for updates in Settings."
+          }
+        }
+      }
+    },
+    "Only install the update if Settings shows exactly the target version. If it shows a higher version, don't install it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只有设置里显示的正是目标版本才安装；如果显示更高版本，不要安装。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only install the update if Settings shows exactly the target version. If it shows a higher version, don't install it."
+          }
+        }
+      }
+    },
+    "After updating, remove the Delayed OTA profile and turn Supervised Mode off.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "升级完成后，删除延迟 OTA 描述文件并关闭监督模式。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After updating, remove the Delayed OTA profile and turn Supervised Mode off."
+          }
+        }
+      }
+    },
+    "remaining": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剩余"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "remaining"
+          }
+        }
+      }
+    },
+    "Set to ON. Restart the device, then install the profile.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已开启。请重启设备，然后再安装描述文件。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set to ON. Restart the device, then install the profile."
+          }
+        }
+      }
+    },
+    "Set to OFF. Restart the device to apply.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已关闭。请重启设备生效。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set to OFF. Restart the device to apply."
+          }
+        }
+      }
+    },
+    "Don't use this if the device is already managed by MDM. A setup screen may appear after the next respring or reboot. Restart the device to apply.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果设备已被 MDM 管理，请不要使用。下次注销或重启后可能出现设置屏幕。重启设备后生效。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don't use this if the device is already managed by MDM. A setup screen may appear after the next respring or reboot. Restart the device to apply."
+          }
+        }
+      }
+    },
+    "Turn on Supervised Mode on the Home tab, restart the device, then download a delayed OTA profile for your target version and install it from Settings. Delayed OTA profiles do not work on iOS 27 and above.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在主页开启监督模式，重启设备，然后下载目标版本的延迟 OTA 描述文件并在设置中安装。延迟 OTA 描述文件在 iOS 27 及以上无效。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on Supervised Mode on the Home tab, restart the device, then download a delayed OTA profile for your target version and install it from Settings. Delayed OTA profiles do not work on iOS 27 and above."
+          }
+        }
+      }
+    },
+    "If the version still doesn't appear, try Reset All Settings!": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果实在刷不出版本！尝试还原手机设置！"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the version still doesn't appear, try Reset All Settings!"
+          }
+        }
+      }
+    },
+    "TrollStore Delayed OTA Guide, tap to expand": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "巨魔延迟 OTA 教程，点击展开"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TrollStore Delayed OTA Guide, tap to expand"
+          }
+        }
+      }
+    },
+    "Before updating, it is recommended to clean up the jailbreak/TrollStore environment to prevent jailbreak detection.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新前建议清理越狱/巨魔环境，防止被越狱检测。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before updating, it is recommended to clean up the jailbreak/TrollStore environment to prevent jailbreak detection."
+          }
+        }
+      }
+    },
+    "After updating, remove the Delayed OTA profile and turn Supervised Mode off. If you have no certificate to remove supervision, you can leave it on; supervision does not affect use.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "升级完成后，删除延迟 OTA 描述文件并关闭监督模式。如果你没证书取消监管模式，可以不取消，监管模式不影响使用。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After updating, remove the Delayed OTA profile and turn Supervised Mode off. If you have no certificate to remove supervision, you can leave it on; supervision does not affect use."
+          }
+        }
+      }
+    },
+    "Install": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install"
+          }
+        }
+      }
+    },
+    "Minimum requirement iOS 14.5": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低系统要求 iOS 14.5"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimum requirement iOS 14.5"
+          }
+        }
+      }
+    },
+    "Minimum requirement iPadOS 14.5": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最低系统要求 iPadOS 14.5"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimum requirement iPadOS 14.5"
+          }
+        }
+      }
+    },
+    "Model: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "机型：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model: %@"
+          }
+        }
+      }
+    },
+    "System: %@": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系统：%@"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System: %@"
+          }
+        }
+      }
+    },
+    "Model": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "机型"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
+          }
+        }
+      }
+    },
+    "System": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系统"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System"
+          }
+        }
+      }
+    },
+    "If you are already on iOS 27, this delayed update method is no longer supported. Use the MDM delay update method instead.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果你已经是 iOS 27 版本，已经不支持该种延迟更新方法，请使用 MDM 延迟更新方式。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you are already on iOS 27, this delayed update method is no longer supported. Use the MDM delay update method instead."
+          }
+        }
+      }
+    },
+    "MDM Delay Update Guide": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MDM 延迟更新方式教程"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MDM Delay Update Guide"
+          }
+        }
+      }
+    },
+    "If Supervised Mode fails to turn on, sign the app with its Bundle Identifier changed to the certificate ID and install it again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果监督模式开启失败，请在签名的时候将应用的 Bundle Identifier 改为证书 ID 安装。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If Supervised Mode fails to turn on, sign the app with its Bundle Identifier changed to the certificate ID and install it again."
+          }
+        }
+      }
+    },
+    "Image preview": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图片预览"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Image preview"
+          }
+        }
+      }
+    },
+    "Not supported": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不支持"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not supported"
+          }
+        }
+      }
+    },
+    "Confirm": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "确认"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm"
+          }
+        }
+      }
+    },
+    "Unable to change Supervised Mode": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法修改监管模式"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to change Supervised Mode"
+          }
+        }
+      }
+    },
+    "Supervised Mode is enabled. Restart the device, then install the profile.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "监管模式已开启，请重启设备，然后再安装描述文件。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supervised Mode is enabled. Restart the device, then install the profile."
+          }
+        }
+      }
+    },
+    "Please try signing the app with its Bundle Identifier changed to the certificate ID when installing. Supervision does not affect device use; it only shows text at the top of Settings. If it cannot be turned off, do not use computer software to turn it off, as compatibility issues may cause data loss on the device!": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请尝试在签名的时候将应用 Bundle Identifier 改为证书 ID 安装。监管不会影响设备使用，仅设置顶部显示文字；如无法关闭，请勿使用电脑软件关闭，可能因适配问题导致设备丢失资料！后期巨魔 3.0 发布再来关闭。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please try signing the app with its Bundle Identifier changed to the certificate ID when installing. Supervision does not affect device use; it only shows text at the top of Settings. If it cannot be turned off, do not use computer software to turn it off, as compatibility issues may cause data loss on the device! Come back to turn it off once TrollStore 3.0 is released."
+          }
+        }
+      }
+    },
+    "Profiles": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "描述文件"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profiles"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
