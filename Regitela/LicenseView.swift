@@ -87,7 +87,7 @@ private struct LicenseActivateView: View {
                     }
                     Button {
                         var msg: NSString?
-                        if license.activateWithCode(code, error: &msg) {
+                        if license.activate(withCode: code, error: &msg) {
                             onActivated()
                         } else {
                             errorText = (msg as String?) ?? "激活失败"
